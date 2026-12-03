@@ -11,8 +11,8 @@ button:disabled{cursor:wait;opacity:.6}
 .name{grid-area:name;padding-top:8px}
 .bio-copy{grid-area:copy;min-width:0}
 .bio-copy>p{margin:12px 0}
-.bio-portrait{grid-area:portrait;position:relative;width:200px;max-width:100%;aspect-ratio:1;margin-top:12px;overflow:hidden;border-radius:0}
-.bio-portrait img{position:absolute;display:block;width:144%;max-width:none;height:auto;left:-16.6667%;top:-75%;border-radius:0}
+.bio-portrait{grid-area:portrait;width:200px;max-width:100%;margin-top:12px;border-radius:0}
+.bio-portrait img{display:block;width:100%;height:auto;border-radius:0}
 .email-line{font-size:13px}
 .bio-links{grid-area:links;margin:18px 0 0;font-size:13px}
 .page-tab[aria-selected="true"]{color:#222;font-weight:700}
